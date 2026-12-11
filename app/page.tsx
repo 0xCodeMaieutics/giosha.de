@@ -43,7 +43,7 @@ export default function Home() {
               Anfrage senden
             </a>
             <a className="btn ghost" href={site.calendly} target="_blank" rel="noopener noreferrer">
-              30-Min-Gespräch buchen <ArrowUpRight />
+              12-Min-Gespräch buchen <ArrowUpRight />
             </a>
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function Home() {
               <li>
                 <a href={site.calendly} target="_blank" rel="noopener noreferrer">
                   <span className="icon"><Calendar /></span>
-                  <span>30-Min-Gespräch buchen</span>
+                  <span>12-Min-Gespräch buchen</span>
                 </a>
               </li>
               <li>
