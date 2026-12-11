@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Datenschutz · Giorgi Sharashenidze", robots: { index: false } };
+export const metadata: Metadata = { title: "Datenschutz · Gio Shara", robots: { index: false } };
 
 export default function Datenschutz() {
   return (
@@ -10,7 +10,7 @@ export default function Datenschutz() {
 
       <h2>Verantwortlicher</h2>
       <p>
-        {site.name}, {site.address.slice(0, 2).join(", ")}
+        {site.legalName}, {site.address.slice(0, 2).join(", ")}
         <br />
         E-Mail: <a href={`mailto:${site.email}`}>{site.email}</a>
       </p>
