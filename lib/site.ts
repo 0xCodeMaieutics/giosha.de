@@ -1,5 +1,6 @@
 export const site = {
-  name: "Giorgi Sharashenidze",
+  name: "Gio Shara",
+  legalName: "Giorgi Sharashenidze",
   role: "Personalvermittler für Fachkräfte aus Drittstaaten",
   city: "Stuttgart",
   email: "meet@giosha.dev",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = { title: "Impressum · Giorgi Sharashenidze", robots: { index: false } };
+export const metadata: Metadata = { title: "Impressum · Gio Shara", robots: { index: false } };
 
 export default function Impressum() {
   return (
@@ -10,7 +10,7 @@ export default function Impressum() {
 
       <h2>Angaben gemäß § 5 DDG</h2>
       <p>
-        {site.name}
+        {site.legalName}
         <br />
         {site.role}
         <br />
@@ -33,7 +33,7 @@ export default function Impressum() {
 
       <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p>
-        {site.name}
+        {site.legalName}
         <br />
         {site.address.slice(0, 2).join(", ")}
       </p>
